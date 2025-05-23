@@ -1,0 +1,7 @@
+{
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  // "java.jdt.ls.java.home": "~/.jdks/jdk-21.0.7,"
+  "java.debug.settings.onBuildFailureProceed": true,
+  "explorer.compactFolders": true
+}
